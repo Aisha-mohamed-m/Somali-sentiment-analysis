@@ -1,0 +1,13 @@
+Model,Representation,Evaluation,Accuracy,Macro F1
+Dummy Classifier,None,Test,0.429,
+Logistic Regression,"Word TF-IDF (1,2)",Test,0.441,0.421
+Multinomial Naive Bayes,"Word TF-IDF (1,2)",Test,0.45,0.202
+Linear SVC,"Word TF-IDF (1,2)",Test,0.454,0.415
+Logistic Regression,"Word TF-IDF (1,1)",Test,0.437,0.415
+Logistic Regression,"Word TF-IDF, no class weight",Test,0.471,0.344
+Logistic Regression,Word TF-IDF + Oversampling,Test,0.457,0.385
+Logistic Regression,Word TF-IDF + Undersampling,Test,0.411,0.404
+Logistic Regression,"Character TF-IDF (3,5)",Test,0.527,0.51
+Linear SVC,"Character TF-IDF (3,5)",Test,0.515,0.479
+Logistic Regression,"Character TF-IDF (2,5), C=3",Validation,0.511,0.483
+Final Logistic Regression,"Character TF-IDF (2,5), C=3",Test,0.521,0.496

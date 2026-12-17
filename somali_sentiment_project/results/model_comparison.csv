@@ -1,0 +1,6 @@
+Approach,Model,Analyzer,Ngram,C,Validation Accuracy,Validation Macro F1
+Character TF-IDF + Logistic Regression,Logistic Regression,char,"(2, 5)",3.0,0.5114613180515759,0.4829839236571223
+Character TF-IDF + Linear SVM,Linear SVM,char,"(2, 5)",1.0,0.49570200573065903,0.4526392124347306
+Word TF-IDF + Logistic Regression,Logistic Regression,word,"(1, 2)",1.0,0.4355300859598854,0.4235205632574054
+Word TF-IDF + Linear SVM,Linear SVM,word,"(1, 2)",1.0,0.4383954154727794,0.411745476481278
+Word TF-IDF + Naive Bayes,Naive Bayes,word,"(1, 2)",1.0,0.43982808022922637,0.18408686760914023
